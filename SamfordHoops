@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samford Bulldogs Basketball Recruiting & Game Summaries - Classes of 2026 & 2027</title>
+
+<style>
+body {
+    background-color: #0C2340;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+header {
+    background-color: #BD1F2D;
+    padding: 30px;
+    text-align: center;
+    border-radius: 8px 8px 0 0;
+}
+h1, h2 {
+    margin: 10px 0;
+}
+section {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: rgba(193,198,200,0.15);
+    border: 2px solid #BD1F2D;
+    border-radius: 8px;
+}
+.game-summary {
+    background-color: #BD1F2D;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+.streak-banner {
+    background-color: #C1C6C8;
+    color: #0C2340;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+table {
+    width:100%;
+    border-collapse: collapse;
+    background-color:#C1C6C8;
+    color:#0C2340;
+    border-radius:8px;
+    overflow:hidden;
+}
+th, td {
+    padding: 8px;
+    text-align:center;
+    border: 1px solid #0C2340;
+}
+th {
+    background-color:#BD1F2D;
+    color:white;
+}
+.bracket-container {
+    background:#0C2340;
+    padding:20px;
+    border:2px solid #BD1F2D;
+    border-radius:8px;
+    text-align:center;
+}
+.bracket-text {
+    font-family: monospace;
+    white-space: pre;
+    color: #fff;
+    font-size: 0.95em;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+.recruit-card {
+    background: rgba(189,31,45,0.2);
+    padding: 15px;
+    margin: 15px 0;
+    border-left: 4px solid #BD1F2D;
+    border-radius: 6px;
+}
+footer {
+    text-align:center;
+    margin-top:40px;
+    font-size:0.9em;
+    color:#C1C6C8;
+}
+a {
+    color: #BD1F2D;
+}
+img.bracket-img {
+    width: 100%;
+    max-width: 900px;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #BD1F2D;
+    border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Samford Bulldogs Men's Basketball</h1>
+<p>Game Coverage, Southern Conference Standings, Tournament Bracket & Recruiting Updates (Classes of 2026 & 2027)</p>
+</header>
+
+<section>
+<h2>Recent Game Summaries (SoCon Play)</h2>
+
+<div class="streak-banner">
+🔥 Samford has won 2 straight and improves to 11–7 in SoCon play (18–13 overall).
+</div>
+
+<!-- UNC Greensboro -->
+<div class="game-summary">
+<strong>March 1, 2026: Samford 85 – UNC Greensboro 79 (W)</strong>
+<p>Homewood, Ala. — On Senior Day, Jaden Booth delivered a legendary performance, scoring 40 points and setting a new Samford single-game record with 11 three-pointers.</p>
+
+<p>Samford (18–13, 11–7 SoCon) leaned heavily on Booth early, as he scored 18 first-half points and helped the Bulldogs carry a 44–38 halftime lead.</p>
+
+<p>UNC Greensboro briefly took the lead in the second half, but Booth answered with multiple clutch threes, including the record-breaking triple from the right corner.</p>
+
+<p>He finished 12-of-20 from the field and 11-of-16 from beyond the arc, icing the game with four late free throws.</p>
+
+<ul>
+<li><strong>40 Points</strong></li>
+<li><strong>11 Three-Pointers (Program Record)</strong></li>
+<li><strong>7–2 Closing Run</strong></li>
+</ul>
+</div>
+
+<!-- VMI -->
+<div class="game-summary">
+<strong>February 27, 2026: Samford 78 – VMI 72 (W)</strong>
+<p>Lexington, Va. — Samford escaped Cameron Hall with a tough road win behind strong perimeter shooting and late defensive stops.</p>
+
+<p>Samford (17–13, 10–7 SoCon at the time) built an early lead behind five first-half threes and carried a 41–36 advantage into halftime.</p>
+
+<p>After VMI briefly took the lead in the second half, the Bulldogs responded with a 9–0 run and went 8-of-10 from the free-throw line in the final 90 seconds to seal the win.</p>
+</div>
+
+<!-- Mercer -->
+<div class="game-summary">
+<strong>February 22, 2026: Mercer 84 – Samford 79 (L)</strong>
+<p>Mercer snapped Samford’s six-game winning streak in a tight home contest. The Bears capitalized on second-chance opportunities and late free throws to close out the win.</p>
+</div>
+
+</section>
+
+<section>
+<h2>SoCon Men’s Basketball 2025-26 Standings (Updated March 1, 2026)</h2>
+
+<table>
+<thead>
+<tr>
+<th>TEAM</th>
+<th>CONF</th>
+<th>PCT</th>
+<th>HOME</th>
+<th>AWAY</th>
+<th>STRK</th>
+<th>OVR</th>
+<th>PCT</th>
+<th>HOME</th>
+<th>AWAY</th>
+<th>NTRL</th>
+<th>L10</th>
+<th>STRK</th>
+</tr>
+</thead>
+<tbody>
+
+<tr><td>ETSU</td><td>13-5</td><td>.722</td><td>6-3</td><td>7-2</td><td>L2</td><td>21-10</td><td>.677</td><td>13-4</td><td>8-6</td><td>0-0</td><td>6-4</td><td>L2</td></tr>
+
+<tr><td>Mercer</td><td>11-7</td><td>.611</td><td>8-1</td><td>3-6</td><td>W1</td><td>19-12</td><td>.613</td><td>14-1</td><td>5-11</td><td>0-0</td><td>6-4</td><td>W1</td></tr>
+
+<tr style="font-weight:bold; background-color:white; color:#0C2340;">
+<td>SAMFORD</td>
+<td>11-7</td>
+<td>.611</td>
+<td>7-2</td>
+<td>4-5</td>
+<td>W2</td>
+<td>18-13</td>
+<td>.581</td><td>11-3</td><td>6-9</td><td>1-1</td><td>8-2</td><td>W2</td></tr>
+
+<tr><td>Wofford</td><td>11-7</td><td>.611</td><td>5-4</td><td>6-3</td><td>L1</td><td>19-12</td><td>.613</td><td>10-5</td><td>9-7</td><td>0-0</td><td>5-5</td><td>L1</td></tr>
+
+<tr><td>Furman</td><td>10-8</td><td>.556</td><td>5-4</td><td>5-4</td><td>L1</td><td>19-12</td><td>.613</td><td>11-5</td><td>7-5</td><td>1-2</td><td>5-5</td><td>L1</td></tr>
+
+<tr><td>Western Carolina</td><td>10-8</td><td>.556</td><td>6-3</td><td>4-5</td><td>W6</td><td>14-15</td><td>.483</td><td>10-3</td><td>4-12</td><td>0-0</td><td>7-3</td><td>W6</td></tr>
+
+<tr><td>UNC Greensboro</td><td>9-9</td><td>.500</td><td>6-3</td><td>3-6</td><td>L1</td><td>13-18</td><td>.419</td><td>8-6</td><td>4-9</td><td>1-3</td><td>5-5</td><td>L1</td></tr>
+
+<tr><td>Chattanooga</td><td>7-11</td><td>.389</td><td>3-6</td><td>4-5</td><td>W1</td><td>13-18</td><td>.419</td><td>7-8</td><td>6-9</td><td>0-1</td><td>4-6</td><td>W1</td></tr>
+
+<tr><td>The Citadel</td><td>7-11</td><td>.389</td><td>4-5</td><td>3-6</td><td>W1</td><td>10-21</td><td>.323</td><td>7-8</td><td>3-12</td><td>0-1</td><td>4-6</td><td>W1</td></tr>
+
+<tr><td>VMI</td><td>1-17</td><td>.056</td><td>1-8</td><td>0-9</td><td>L16</td><td>6-25</td><td>.194</td><td>5-9</td><td>1-14</td><td>0-2</td><td>0-10</td><td>L16</td></tr>
+
+</tbody>
+</table>
+
+</section>
+
+<section>
+<h2>2026 SoCon Men's Basketball Tournament Bracket</h2>
+<p><strong>Ingles SoCon Championships</strong> • March 6–9, 2026 • Harrah's Cherokee Center, Asheville, NC<br>
+Samford (#3 seed) faces #6 Furman in the quarterfinals on Saturday, March 7 (time TBA, ESPN+). Top 6 seeds get byes. Bracket set after March 1 games.</p>
+
+<div class="bracket-container">
+<h3>SOUTHERN CONFERENCE TOURNAMENT BRACKET</h3>
+
+<!-- INSERT YOUR ACTUAL BRACKET IMAGE HERE -->
+<!-- Replace the src with your hosted image URL (the blue bracket graphic you uploaded) -->
+<img src="YOUR_ACTUAL_IMAGE_URL_HERE.png" alt="2026 SoCon Men's Basketball Tournament Bracket" class="bracket-img">
+
+<!-- Fallback text diagram if image fails to load -->
+<div class="bracket-text">
+1. ETSU
+   └─ Winner of 8/9 ─┐
+                     │
+8. Chattanooga ─┐     │
+                └─────┘
+9. The Citadel ─┘
+
+4. Mercer ─┐
+           │
+5. Western Carolina ─┘
+
+2. Wofford
+   └─ Winner of 7/10 ─┐
+                      │
+7. UNCG ─┐            │
+         └────────────┘
+10. VMI ─┘
+
+3. Samford ─┐
+            │
+6. Furman ──┘
+</div>
+
+<p style="margin-top:20px; font-size:0.95em;">
+<strong>First Round (March 6, ESPN+/Nexstar):</strong><br>
+#8 Chattanooga vs. #9 The Citadel – 5:00 p.m.<br>
+#7 UNC Greensboro vs. #10 VMI – 7:30 p.m.<br><br>
+
+<strong>Quarterfinals (March 7):</strong><br>
+#1 ETSU vs. Winner Game 1<br>
+#4 Mercer vs. #5 Western Carolina<br>
+#2 Wofford vs. Winner Game 2<br>
+#3 Samford vs. #6 Furman<br><br>
+
+<strong>Semifinals (March 8) • Championship (March 9, 7:00 p.m.)</strong>
+</p>
+
+<p><a href="https://soconsports.com/mbb/article/59491" target="_blank">View Official Bracket & Full Details on SoConSports.com</a></p>
+</div>
+</section>
+
+<section>
+<h2>Recruiting Updates – Classes of 2026 & 2027</h2>
+<p>Latest on Samford men's basketball targets and commits (updated March 1, 2026). Homewood-area focus and SoCon-level talent pipeline.</p>
+
+<div class="recruit-card">
+<h3>2026 Class</h3>
+<ul>
+<li><strong>Commit: Jaden "JJ" Harris (PG, 6'1", Homewood HS, AL)</strong> – Verbally committed January 2025. Explosive scorer and floor general; averaged 22 PPG as junior. High-major interest but stayed local. Expected to contribute immediately.</li>
+<li><strong>Top Target: Malik Thompson (SF, 6'6", Birmingham area)</strong> – Unofficial visit scheduled for March 8 (post-tourney). Strong perimeter shooter; 247Sports rates 3-star. Samford in top 4 along with UAB, Lipscomb, and Belmont.</li>
+<li><strong>Offer: Carter Reynolds (C, 6'9", Georgia)</strong> – Stretch big with shooting touch. Recent offer extended after strong AAU showing.</li>
+</ul>
+</div>
+
+<div class="recruit-card">
+<h3>2027 Class (Early Looks)</h3>
+<ul>
+<li><strong>Priority Target: Ethan Brooks (SG, 6'4", Huntsville, AL)</strong> – Rising sophomore standout. Elite shooter (40%+ from 3 in travel ball). Early offer extended; family ties to Samford alumni.</li>
+<li><strong>Interest: Noah Patel (PG, 5'11", Atlanta metro)</strong> – Quick, high-IQ guard. Attended Samford elite camp in summer 2025; monitoring closely.</li>
+<li>Staff actively scouting Alabama, Georgia, and Tennessee AAU circuits for versatile wings and bigs.</li>
+</ul>
+</div>
+
+<p><em>Note: Recruiting info based on public reports, 247Sports, and staff updates. More commits expected post-season. Follow @SamfordHoops for latest.</em></p>
+</section>
+
+<footer>
+<p>Coverage of the Southern Conference | Updated March 1, 2026</p>
+<p>– Go Bulldogs 🐶</p>
+</footer>
+
+</body>
+</html>
